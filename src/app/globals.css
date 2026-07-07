@@ -1,0 +1,87 @@
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-satoshi: "Satoshi", sans-serif;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --page-padding: clamp(1rem, 3vw, 5rem);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: clamp(15px, 1.05vw, 16px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  @apply bg-cream text-night-300 antialiased;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto w-full max-w-[1440px];
+    padding-left: var(--page-padding);
+    padding-right: var(--page-padding);
+  }
+
+  .section-eyebrow {
+    @apply font-manrope font-bold text-green-vivo-300;
+    font-size: clamp(0.875rem, 1.2vw, 1rem);
+    letter-spacing: 0.32px;
+  }
+
+  .section-title {
+    @apply font-slab font-extrabold text-night-300;
+    font-size: clamp(1.75rem, 3.2vw, 3rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+  }
+
+  .section-subtitle {
+    @apply font-manrope text-text-body;
+    font-size: clamp(1rem, 1.4vw, 1.125rem);
+    line-height: 1.52;
+  }
+
+  .stat-number {
+    @apply font-slab font-extrabold leading-none text-green-vivo-300;
+    font-size: clamp(2.25rem, 5vw, 4.375rem);
+  }
+
+  .stat-label {
+    @apply font-satoshi font-bold text-green-vivo-300;
+    font-size: clamp(0.875rem, 1.3vw, 1.125rem);
+  }
+}
+
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 0.5s var(--ease-smooth),
+      transform 0.5s var(--ease-smooth);
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

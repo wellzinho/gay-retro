@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 370 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Controles">
+<g id="Group">
+<path id="Vector" d="M17.0395 22H25.5592C32.8618 22 35.2961 38 42.5987 38H51.1184" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M17.0395 38H25.5592C32.8618 38 35.2961 22 42.5987 22H51.1184" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M46.25 16L53.5526 22L46.25 28" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_4" d="M46.25 28L53.5526 34L46.25 40" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Group_2">
+<path id="Vector_5" d="M108.322 20.5C108.322 19.6716 107.505 19 106.497 19C105.488 19 104.671 19.6716 104.671 20.5V39.5C104.671 40.3284 105.488 41 106.497 41C107.505 41 108.322 40.3284 108.322 39.5V20.5Z" fill="var(--fill-0, #EEF4EC)"/>
+<path id="Vector_6" d="M129.013 19V41L109.539 30L129.013 19Z" fill="var(--fill-0, #EEF4EC)"/>
+</g>
+<path id="Vector_7" d="M185 55C201.805 55 215.428 43.8071 215.428 30C215.428 16.1929 201.805 5 185 5C168.195 5 154.572 16.1929 154.572 30C154.572 43.8071 168.195 55 185 55Z" fill="var(--fill-0, #1DB954)"/>
+<path id="Vector_8" d="M176.48 18V42L203.257 30L176.48 18Z" fill="var(--fill-0, #04200A)"/>
+<g id="Group_3">
+<path id="Vector_9" d="M265.329 20.5C265.329 19.6716 264.512 19 263.503 19C262.495 19 261.678 19.6716 261.678 20.5V39.5C261.678 40.3284 262.495 41 263.503 41C264.512 41 265.329 40.3284 265.329 39.5V20.5Z" fill="var(--fill-0, #EEF4EC)"/>
+<path id="Vector_10" d="M240.987 19V41L260.461 30L240.987 19Z" fill="var(--fill-0, #EEF4EC)"/>
+</g>
+<g id="Group_4">
+<path id="Vector_11" d="M314.013 22H340.789C343.372 22 345.848 22.8429 347.674 24.3431C349.5 25.8434 350.526 27.8783 350.526 30" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_12" d="M345.658 17L351.743 22L345.658 27" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_13" d="M352.961 38H326.184C323.602 38 321.125 37.1571 319.299 35.6569C317.473 34.1566 316.447 32.1217 316.447 30" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_14" d="M321.316 43L315.23 38L321.316 33" stroke="var(--stroke-0, #D6EAD7)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>
